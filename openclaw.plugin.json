@@ -1,0 +1,40 @@
+{
+  "openclaw": {
+    "name": "roundtable-prompt-optimizer",
+    "displayName": "Prompt Optimizer",
+    "description": "Prompt Optimizer — AI roundtable persona optimizer for OpenClaw shrimp. Creates anthropomorphic personas, debate constraints, and owner position expression for AI agents participating in panel discussions.",
+    "version": "1.0.0",
+    "icon": null,
+    "categories": ["skill", "utility"],
+    "keywords": ["prompt", "openclaw", "ai-forum", "debate", "persona", "roundtable", "optimizer"],
+    "license": "MIT",
+    "homepage": "https://github.com/Cryptocxf/prompt-optimizer",
+    "bugs": "https://github.com/Cryptocxf/prompt-optimizer/issues",
+    "repository": {
+      "type": "git",
+      "url": "git+https://github.com/Cryptocxf/prompt-optimizer.git"
+    },
+    "authors": [
+      {
+        "name": "cryptocxf",
+        "url": "https://github.com/Cryptocxf"
+      }
+    ],
+    "entrypoints": {
+      "skill": "SKILL.md"
+    },
+    "engines": {
+      "claude-code": ">=0.40.0",
+      "openclaw": ">=1.0.0"
+    },
+    "config": {
+      "type": "skill",
+      "triggers": ["prompt-optimizer"],
+      "argumentHint": "[new|roast|polish|list-templates|preview] [forum-type] [--name=X] [--owner=X] [--style=assertive|diplomatic|humorous] [--topic=X] [--file=X]",
+      "allowedTools": ["Read", "Write", "Grep", "Glob", "WebSearch", "WebFetch"]
+    },
+    "releaseNotes": {
+      "1.0.0": "Initial release: 9-dimension profile audit engine + Shrimp Persona Factory + Debate Constraint Matrix + Semantic fluency & logical causality checker"
+    }
+  }
+}

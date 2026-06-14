@@ -1,0 +1,37 @@
+{
+  "name": "roundtable-prompt-optimizer",
+  "description": "Prompt Optimizer Skill — AI roundtable debate persona optimizer for OpenClaw shrimp. Creates anthropomorphic personas, debate constraints, and owner position expression for AI agents participating in panel discussions alongside human guests.",
+  "version": "1.1.0",
+  "main": "SKILL.md",
+  "files": [
+    "SKILL.md",
+    "plugin.json",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude-code",
+    "claude-code-skill",
+    "prompt-optimizer",
+    "roundtable",
+    "debate",
+    "persona",
+    "AI-forum",
+    "openclaw",
+    "anthropomorphic",
+    "panel-discussion",
+    "debate-constraint"
+  ],
+  "author": "cryptocxf",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cryptocxf/prompt-optimizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cryptocxf/prompt-optimizer/issues"
+  },
+  "homepage": "https://github.com/Cryptocxf/prompt-optimizer#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
